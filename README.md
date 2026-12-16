@@ -12,6 +12,10 @@ The plugin adds one hosted MCP server, `https://contextmemo.com/api/mcp`. There 
 - At least one brand set up in that account. If you connect before setting one up, the sign-in page links to brand setup. Finish it, then click Connect again in Cursor.
 - A new brand's reports fill in as its first scans finish, so visibility and prompt results are sparse on day one.
 
+## Sign in with Claude
+
+When you connect this MCP server, the Context Memo sign-in page can show **Continue with Claude**. Use it to create a Context Memo account or sign in with the Claude account you already use. Your Claude profile must use a work email; personal addresses are not accepted. If you are new, you name your first brand, then approve which brands and tools this connection may use on the consent screen.
+
 ## Setup
 
 ### Claude
