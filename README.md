@@ -40,16 +40,20 @@ Ask the agent in plain language. It starts with `list_brands` to find the brand 
 
 ## Tools
 
-Which tools appear depends on the permissions you approve when connecting.
+Which tools appear depends on the permissions you approve when connecting. Read tools are always on. Tools marked with a permission appear only when you switch it on.
 
 | Area | Tools |
 | --- | --- |
-| Brands | `list_brands`, `get_brand_summary`, `get_brand_context`, `get_integration_status` |
-| Visibility and reporting | `get_visibility_report`, `get_prompt_results`, `get_competitor_share`, `get_content_gaps`, `get_ai_traffic`, `get_search_console_summary`, `get_memo_performance`, `get_page_performance`, `export_dataset` |
-| Memos | `list_memos`, `get_memo`, `create_memo_draft`, `update_memo` |
-| Landing pages | `list_pages`, `get_page`, `create_page`, `update_page`, `duplicate_page`, `add_section`, `update_section`, `remove_section`, `upload_page_asset`, `list_page_versions`, `restore_page_version`, `get_preview_url`, `publish_page`, `set_page_share_link`, `convert_to_freeform`, `apply_freeform_layout`, `set_page_site_widgets`, `set_embed`, `get_widget_spec`, `export_deck` |
-| Leads, chat, and calls | `list_offers`, `list_leads`, `get_chat_activity`, `list_calls`, `get_call` |
-| Threads and presentations | `list_threads`, `get_thread`, `get_thread_results`, `get_pitch_context`, `create_presentation` |
+| Brands | `list_brands`, `get_brand_summary`, `get_brand_context`, `get_integration_status`, `get_pitch_context` |
+| Visibility and reporting | `get_visibility_report`, `get_prompt_results`, `get_competitor_share`, `get_content_gaps`, `get_ai_traffic`, `get_search_console_summary`, `get_memo_performance`, `get_page_performance`, `export_dataset`, `list_offers`, `list_recommendations`, `list_reports`, `get_report_schedule`, `get_weekly_recap_preview`, `get_monthly_report_preview`, `get_daily_brief` |
+| Funnel | `get_funnel_canvas`, `get_funnel_problems`, `get_funnel_search_queries`, `list_funnel_views`, `probe_hubspot_deal_amount` |
+| Memos | `list_memos`, `get_memo`; Edit memos: `update_memo`, `publish_memo`, `unpublish_memo`, `set_memo_redirect`; Spend credits: `create_memo_draft` |
+| Landing pages | `list_pages`, `get_page`, `list_page_versions`, `get_preview_url`, `get_widget_spec`, `export_deck`; Edit pages: `create_page`, `update_page`, `duplicate_page`, `add_section`, `update_section`, `remove_section`, `upload_page_asset`, `restore_page_version`, `convert_to_freeform`, `apply_freeform_layout`, `apply_page_feedback`, `create_presentation`; Publish pages: `publish_page`, `set_page_share_link` |
+| Threads | `list_threads`, `get_thread`, `get_thread_results`, `get_simulation_cohort_rollup`; Spend credits: `start_free_thread`, `create_thread_checkout` |
+| Outbound | `list_campaigns`, `get_apollo_filters`, `find_contacts`; Edit pages: `propose_campaigns`, `save_campaigns`, `research_accounts`, `draft_case`, `approve_case`, `import_contacts`, `set_campaign_sender`, `set_campaign_send`, `build_cohort`, `draft_cohort_emails`, `mark_message_copied`, `find_accounts`, `import_found_accounts`, `reveal_contacts`, `find_contact_emails`; Publish pages: `lock_cohort`; Spend credits: `run_campaign_thread` |
+| Calls, leads, and deals | Read calls and leads: `list_leads`, `get_chat_activity`, `list_calls`, `get_call`, `list_deals`, `list_funnel_records`, `list_accounts`, `list_cohorts`, `export_cohort`, `get_campaign_progress`, `get_campaign_canvas`, `get_campaign_links`, `get_contact_links` |
+
+Read calls and leads and Publish pages cannot be on in the same connection.
 
 No tool sends your conversation or its history to Context Memo. Tools receive only the arguments shown in each call.
 
