@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "context-memo": {
+      "type": "http",
+      "url": "https://contextmemo.com/api/mcp"
+    }
+  }
+}

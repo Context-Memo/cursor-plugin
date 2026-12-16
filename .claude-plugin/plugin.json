@@ -1,0 +1,14 @@
+{
+  "name": "context-memo-mcp",
+  "version": "1.0.1",
+  "description": "AI visibility reports, prompt results, competitor share, memos, and landing pages for your Context Memo brands.",
+  "author": {
+    "name": "Context Memo",
+    "email": "stephen@contextmemo.com",
+    "url": "https://contextmemo.com"
+  },
+  "homepage": "https://contextmemo.com",
+  "repository": "https://github.com/Context-Memo/cursor-plugin",
+  "license": "MIT",
+  "keywords": ["context-memo", "ai-visibility", "aeo", "geo", "ai-search", "mcp"]
+}
