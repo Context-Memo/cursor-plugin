@@ -55,6 +55,10 @@ Which tools appear depends on the permissions you approve when connecting. Read 
 
 Read calls and leads and Publish pages cannot be on in the same connection.
 
+### Outbound and opt-outs
+
+Context Memo never sends email or LinkedIn messages. Outbound tools research accounts, find contacts, and draft messages for you to review. You send them yourself, by hand from your own mailbox or through your own sequence tool such as Salesloft, and that sender handles unsubscribe links and opt-out requests. Before sending, add an opt-out line to each message, remove anyone who has opted out, and follow the email laws that apply to you, such as CAN-SPAM, CASL, and GDPR. Contacts come only from lists you import or Apollo searches you approve, and drafts go only to addresses not marked invalid.
+
 No tool sends your conversation or its history to Context Memo. Tools receive only the arguments shown in each call.
 
 Every tool is annotated as read-only or not, so the client asks before running anything that changes data. A tool that spends AI credits first returns its estimated cost, and the agent runs it only after you approve that cost in the chat.
